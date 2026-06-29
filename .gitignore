@@ -1,0 +1,15 @@
+# Python dependencies and environments
+__pycache__/
+*.py[cod]
+*$py.class
+backend/venv/
+venv/
+.env
+
+# Application specific
+backend/outputs/
+sample_images/
+
+# OS generated files
+.DS_Store
+Thumbs.db
